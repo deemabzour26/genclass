@@ -1,0 +1,44 @@
+
+package genclass;
+class Point<F,T>{
+    F x;T y;
+
+    public Point(F x, T y) {
+        this.x = x;
+        this.y = y;
+    }
+    
+    
+}
+class Student{
+   String name;
+   double gpa;
+
+    public Student(String name, double gpa) {
+        this.name = name;
+        this.gpa = gpa;
+    }
+
+    @Override
+    public String toString() {
+        return " Student {" + "name = " + name +  ", gpa = " + gpa + '}';
+    }
+   
+    
+}
+public class Genclass {
+
+    
+    public static void main(String[] args) {
+       //Point<String> p=new Point(3,"sara");
+        //System.out.println((int)((p.x))+2);
+          //System.out.println(p.y+" ahmad");
+          Point<Student,Student> p2=new Point(new Student("ahmad",4),new Student("arwa",3.5));
+          System.out.println(p2.x);
+          Point<String,Integer> p=new Point(" sara ",5);
+          System.out.println(p.x+" ahmad");
+          System.out.println(p.y+3);
+          
+    }
+    
+}
